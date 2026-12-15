@@ -38,7 +38,7 @@ body {
 <body>  
 <p style="font-family:courier;"></p>
   
-<img src="https://github.com/user-attachments/assets/21ec3ad7-4408-4deb-8d66-4b11eabf9114/?raw=true" alt="plant logo" width="700" height="700">
+<img src="file:///Users/avaphilbrook/Desktop/2.jpeg" alt="Escapism" width="700" height="700">
 
 
    
