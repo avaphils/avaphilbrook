@@ -38,7 +38,7 @@ body {
 <body>  
 <p style="font-family:courier;"></p>
   
-<img src= "file:///Users/avaphilbrook/Desktop/2.jpeg" alt="Desktop Escapism" width="700" height="700">
+<img src= "file:///Users/avaphilbrook/Desktop/2.jpeg" alt="2.jpeg" width="700" height="700">
 
 
    
